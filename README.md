@@ -8,7 +8,7 @@ The subtitles won't be perfect, but they should be good enough to follow the com
 
 ## Setup
 
-You'll need [uv](https://docs.astral.sh/uv/), [FFmpeg](https://ffmpeg.org/), and preferably an NVIDIA GPU. It works without one, just slower: a 90-minute video takes around 30 minutes to transcribe on a fast CPU, compared to 5 minutes on an RTX 5070 Ti.
+You'll need [uv](https://docs.astral.sh/uv/), [FFmpeg](https://ffmpeg.org/), and preferably an NVIDIA GPU. It works without one, just slower: a 90-minute video takes around 30 minutes to transcribe on a fast CPU, compared to 5 minutes on an RTX 5070 Ti. With that GPU, the whole process takes about 10 minutes, including translation.
 
 For Claude Code:
 
