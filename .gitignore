@@ -1,0 +1,17 @@
+__pycache__/
+*~
+
+# Videos and anything derived from them.
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.ts
+*.png
+*.jpg
+*.srt
+cues.json
+cues.txt
+translation.txt
+replacements.txt
